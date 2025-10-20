@@ -71,7 +71,7 @@ async function getPlayerGainsFromPeriod(){
             }
         }
 
-        await delay(5000); // small delay to help with spacing requests
+        await delay(5000); 
     }
 
     await writeToFile(playerDetails, 'competition-data');
